@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Neon Genesis Evangelion",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "evangelion64_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "Japan",
+    "serial": "NEVJ",
+    "revision": "0"
+  },
+  "notes": "Matching progress is 24.43% bytes · 1,161/2,113 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
